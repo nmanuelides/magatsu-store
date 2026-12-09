@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T03:34:30.151Z",
+  "generated": "2026-12-09T04:33:50.588Z",
   "apps": [
     {
       "id": "centread",
@@ -430,16 +430,16 @@
       "category": "Personalización",
       "icon": "media/refractor-bar/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-06T03:17:52.726Z",
+      "updated": "2026-12-09T04:33:38.192Z",
       "platforms": {
         "windows": {
           "kind": "msi",
           "displayName": "Refractor Bar",
-          "version": "0.1.0",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/refractor-bar-windows-v0.1.0/refractor-bar-windows-0.1.0.msi",
-          "size": 62852057,
-          "sha256": "dcac8f27902a135a3c1ec1abfcab314907924e3ca1ed6d7c65e22d8f56f95830",
-          "date": "2026-12-06T03:17:52.726Z"
+          "version": "0.1.1",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/refractor-bar-windows-v0.1.1/refractor-bar-windows-0.1.1.msi",
+          "size": 62856152,
+          "sha256": "a33c64d949947ce99720ce135b3cb7395d78c5180ef020320391c417306a3515",
+          "date": "2026-12-09T04:33:38.192Z"
         }
       }
     },
