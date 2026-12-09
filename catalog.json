@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "generated": "2026-12-09T03:13:35.541Z",
+  "apps": [
+    {
+      "id": "centread",
+      "name": "Centread",
+      "tagline": "Leé más rápido, palabra por palabra.",
+      "description": "Lector de velocidad: abrí un PDF o texto y leelo palabra por palabra en el centro de la pantalla, a las palabras por minuto que elijas.",
+      "category": "Lectura",
+      "icon": "media/centread/icon.svg",
+      "screenshots": [],
+      "updated": "2026-05-31T07:25:49.618Z",
+      "platforms": {
+        "android": {
+          "package": "com.magatsu.centread",
+          "version": "1.0.0",
+          "code": 1,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/centread-android-v1.0.0/centread-android-1.0.0.apk",
+          "size": 94506438,
+          "sha256": "5ea63eddc9fa4b6e32a7f2af8825001699fd535caec302a0aa7ca11bfa3096af",
+          "date": "2026-05-31T07:25:49.618Z"
+        }
+      }
+    },
+    {
+      "id": "deck-forge",
+      "name": "Deck Forge",
+      "tagline": "Analizá tus mazos de Magic.",
+      "description": "App nativa para analizar mazos de Magic: The Gathering: curva de maná, colores, tipos y estadísticas, con un shader de lava de fondo.",
+      "category": "Juegos",
+      "icon": "media/deck-forge/icon.svg",
+      "screenshots": [],
+      "updated": "2026-10-08T05:56:17.890Z",
+      "platforms": {
+        "android": {
+          "package": "com.deckforge.app",
+          "version": "0.2.0",
+          "code": 2,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/deck-forge-android-v0.2.0/deck-forge-android-0.2.0.apk",
+          "size": 4694556,
+          "sha256": "1e004ef879dcdb5d492781d86970895fc060cf9bfd920062a6c6743aa48f1494",
+          "date": "2026-10-08T05:56:17.890Z"
+        }
+      }
+    },
+    {
+      "id": "einkauf",
+      "name": "Einkauf",
+      "tagline": "La lista del súper, compartida.",
+      "description": "Lista de compras simple y rápida para armar y compartir en casa.",
+      "category": "Hogar",
+      "icon": "media/einkauf/icon.svg",
+      "screenshots": [],
+      "updated": "2026-11-27T23:14:04.145Z",
+      "platforms": {
+        "android": {
+          "package": "com.einkauf",
+          "version": "1.0",
+          "code": 1,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/einkauf-android-v1.0/einkauf-android-1.0.apk",
+          "size": 28746963,
+          "sha256": "f545d0dd4475387e63d2909e207072f678834cad5070fb0324b6aa3408f07adc",
+          "date": "2026-11-27T23:14:04.145Z"
+        }
+      }
+    },
+    {
+      "id": "enie",
+      "name": "Eñe",
+      "tagline": "La ñ en cualquier teclado.",
+      "description": "Utilidad invisible para Windows: Ctrl+; escribe ñ y Ctrl+Shift+; escribe Ñ, en cualquier programa. Corre en segundo plano sin ventana.",
+      "category": "Utilidades",
+      "icon": "media/enie/icon.svg",
+      "screenshots": [],
+      "updated": "2026-10-14T23:07:54.931Z",
+      "platforms": {
+        "windows": {
+          "kind": "portable",
+          "exe": "Enie.exe",
+          "startup": true,
+          "version": "2026.10.14.2007",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/enie-windows-v2026.10.14.2007/enie-windows-2026.10.14.2007.exe",
+          "size": 6144,
+          "sha256": "1c8a6a5647b63f18fdac493cabacea3e84e43abf65c303157d27ca632152d563",
+          "date": "2026-10-14T23:07:54.931Z"
+        }
+      }
+    },
+    {
+      "id": "ferrestock",
+      "name": "Ferrestock",
+      "tagline": "El stock de la ferretería, siempre a mano.",
+      "description": "Inventario para ferretería y comercio: cargá productos, controlá cantidades y precios, y mirá qué se está acabando antes de que falte. Se actualiza sola desde GitHub en cada build.",
+      "category": "Negocio",
+      "icon": "media/ferrestock/icon.svg",
+      "screenshots": [],
+      "updated": "2026-11-10T19:46:36Z",
+      "platforms": {
+        "android": {
+          "package": "com.ferrestock.app",
+          "version": "1.16",
+          "code": 16,
+          "url": "https://github.com/nmanuelides/ferrestock/releases/download/build-16/ferrestock-v1.16.apk",
+          "size": 17581996,
+          "date": "2026-11-10T19:46:36Z",
+          "notes": "Move product search to the bottom, next to the main action\n\nThe search field now sits above the bottom navigation on Products and\nabove the order summary on New order, within thumb reach. On Products the\nadd button moved next to it, in the bottom-right corner. While the\nkeyboard is open the search follows it and the tabs or order summary hide\nto leave room for the list.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "github": {
+            "repo": "nmanuelides/ferrestock",
+            "asset": "\\.apk$"
+          }
+        }
+      }
+    },
+    {
+      "id": "filament-manager",
+      "name": "Filament Manager",
+      "tagline": "Tus filamentos Bambu, inventariados.",
+      "description": "Administrá los rollos de filamento de tu impresora Bambu: colores, material, gramos restantes y qué hay cargado en el AMS. App de escritorio en Windows y compañera en Android.",
+      "category": "Impresión 3D",
+      "icon": "media/filament-manager/icon.svg",
+      "screenshots": [],
+      "updated": "2026-11-25T21:32:36.325Z",
+      "platforms": {
+        "android": {
+          "package": "io.github.nmanuelides.bfm",
+          "version": "1.0.7",
+          "code": 10007,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/filament-manager-android-v1.0.7/filament-manager-android-1.0.7.apk",
+          "size": 3265014,
+          "sha256": "c1c103e7976ae435f4fc9ee80c7fdaac2841d0c8ed6c505d5f5b0a2816935e30",
+          "date": "2026-11-25T21:27:43.048Z"
+        },
+        "windows": {
+          "kind": "msi",
+          "displayName": "Bambu Filament Manager",
+          "version": "1.0.28",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/filament-manager-windows-v1.0.28/filament-manager-windows-1.0.28.msi",
+          "size": 60304545,
+          "sha256": "27c8f6b5ddf4522e90b488d4373be23e31ab38fca09bbe93e8d304fc439565cb",
+          "date": "2026-11-25T21:32:36.325Z"
+        }
+      }
+    },
+    {
+      "id": "gappribaldi",
+      "name": "Gappribaldi",
+      "tagline": "Diagnóstico OBD para el Mercedes C350 W204.",
+      "description": "Conecta con un adaptador OBD-II y muestra en vivo los sensores del auto, lee y borra códigos de falla y guarda historial. Hecha a medida para el C350 W204.",
+      "category": "Auto",
+      "icon": "media/gappribaldi/icon.svg",
+      "screenshots": [],
+      "updated": "2026-11-18T00:27:24Z",
+      "platforms": {
+        "android": {
+          "package": "ar.garibaldi.obd",
+          "version": "0.16.0",
+          "code": 17,
+          "url": "https://github.com/nmanuelides/gappribaldi/releases/download/build-17/gappribaldi-v0.16.0.apk",
+          "size": 44634126,
+          "date": "2026-11-18T00:27:24Z",
+          "notes": "v0.16.0: Dashboard más rápido (RPM y velocidad en un solo pedido directo al motor) y agujas que siguen al instante\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "github": {
+            "repo": "nmanuelides/gappribaldi",
+            "asset": "\\.apk$"
+          }
+        }
+      }
+    },
+    {
+      "id": "hal-monitor",
+      "name": "Hal Monitor",
+      "tagline": "El monitor de tu PC con estética de 2001.",
+      "description": "Panel horizontal que muestra CPU, GPU, temperaturas y red de la PC en tiempo real, con la estética de las consolas de 2001: Odisea en el espacio. En Windows se instala el agente que lee los sensores.",
+      "category": "Sistema",
+      "icon": "media/hal-monitor/icon.svg",
+      "screenshots": [],
+      "updated": "2026-11-28T20:46:29.217Z",
+      "platforms": {
+        "android": {
+          "package": "dev.controllingfreak",
+          "version": "1.0.1",
+          "code": 1,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-android-v1.0.1/hal-monitor-android-1.0.1.apk",
+          "size": 25094562,
+          "sha256": "b6b75329ee2a66c2603a8ffb65e2b14332dc061a161181b10673db8ed58cac92",
+          "date": "2026-11-22T09:22:36.666Z"
+        },
+        "windows": {
+          "kind": "portable",
+          "exe": "HalMonitorAgent.exe",
+          "version": "1.0.1",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-windows-v1.0.1/hal-monitor-windows-1.0.1.exe",
+          "size": 65941909,
+          "sha256": "d73834b1b35f93c599dd6c270e9846306708f010ed53a8762fc9fcf385d0ca4f",
+          "date": "2026-11-28T20:46:29.217Z"
+        }
+      }
+    },
+    {
+      "id": "jom-control",
+      "name": "Jom Control",
+      "tagline": "Las luces de Google Home, desde el reloj.",
+      "description": "Companion Android de Jom: prende y apaga luces y enchufes de Google Home desde relojes Amazfit (Zepp OS), sin importar la marca de los dispositivos.",
+      "category": "Hogar",
+      "icon": "media/jom-control/icon.svg",
+      "screenshots": [],
+      "updated": "2026-11-09T00:46:07.674Z",
+      "platforms": {
+        "android": {
+          "package": "com.jom.luces",
+          "version": "0.23",
+          "code": 23,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/jom-control-android-v0.23/jom-control-android-0.23.apk",
+          "size": 31564677,
+          "sha256": "ed123791795e682d9a0dba0b55187baf4da58a1ee18593c21269eccc6ca05db5",
+          "date": "2026-11-09T00:46:07.674Z"
+        }
+      }
+    },
+    {
+      "id": "magatsu-store",
+      "name": "Magatsu store",
+      "tagline": "La mesa de luz donde viven todas las apps.",
+      "description": "El store de todo lo que se programa en casa: instala, actualiza y abre las apps de Android y Windows desde un solo lugar, y se actualiza a sí mismo.",
+      "category": "Sistema",
+      "self": true,
+      "icon": "media/magatsu-store/icon.svg",
+      "screenshots": [],
+      "updated": "2026-12-09T03:12:38.303Z",
+      "platforms": {
+        "android": {
+          "package": "com.magatsu.store",
+          "version": "1.0.2",
+          "code": 10002,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.2/magatsu-store-android-1.0.2.apk",
+          "size": 2446768,
+          "sha256": "163b6f582e2963883f83a6d12bf270e1fe88babbb0a63699df9433c67542f602",
+          "date": "2026-12-09T03:12:38.303Z"
+        },
+        "windows": {
+          "kind": "installer",
+          "args": [
+            "/S",
+            "--force-run"
+          ],
+          "displayName": "Magatsu store",
+          "version": "1.0.2",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.2/magatsu-store-windows-1.0.2.exe",
+          "size": 102357293,
+          "sha256": "0ea98036905b7bd2ca8ccad6d82fd5d3e82a7d45dbced3c24b1e6c9b04beccf4",
+          "date": "2026-12-09T03:12:10.679Z"
+        }
+      }
+    },
+    {
+      "id": "mix-master-2000",
+      "name": "Mix Master 2000",
+      "tagline": "Volumen por app, con perillas de ecualizador ochentoso.",
+      "description": "Controlá el volumen de cada aplicación de Windows desde el teléfono, con una consola que imita un ecualizador de hardware de los 80/90: una perilla por app. En Windows se instala el companion de la bandeja.",
+      "category": "Audio",
+      "icon": "media/mix-master-2000/icon.svg",
+      "screenshots": [
+        "media/mix-master-2000/shot-1.png"
+      ],
+      "updated": "2026-11-24T01:49:13.668Z",
+      "platforms": {
+        "android": {
+          "package": "com.mixmaster",
+          "version": "0.1",
+          "code": 1,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/mix-master-2000-android-v0.1/mix-master-2000-android-0.1.apk",
+          "size": 12438665,
+          "sha256": "e32ea5d734f99f1c546047c446e80549e3c20cd51db887cf2033632d430110d1",
+          "date": "2026-11-22T08:00:31.200Z"
+        },
+        "windows": {
+          "kind": "portable",
+          "exe": "MixMaster2000.exe",
+          "version": "2026.11.23.2249",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/mix-master-2000-windows-v2026.11.23.2249/mix-master-2000-windows-2026.11.23.2249.exe",
+          "size": 52654434,
+          "sha256": "6746863802c0f9579f165010f6464557700b596a5a62fe6805f3828efb5c9ed2",
+          "date": "2026-11-24T01:49:13.668Z"
+        }
+      }
+    },
+    {
+      "id": "mtg-reforged",
+      "name": "MTG Reforged",
+      "tagline": "Un motor de reglas de Magic, para jugar en serio.",
+      "description": "Motor de reglas no oficial de Magic: The Gathering, con modo aventura, constructor de mazos, filtros y partidas contra la IA. Disponible en Android y en Windows.",
+      "category": "Juegos",
+      "icon": "media/mtg-reforged/icon.svg",
+      "screenshots": [
+        "media/mtg-reforged/shot-1.webp",
+        "media/mtg-reforged/shot-2.webp",
+        "media/mtg-reforged/shot-3.webp",
+        "media/mtg-reforged/shot-4.webp",
+        "media/mtg-reforged/shot-5.webp"
+      ],
+      "updated": "2026-12-08T19:15:39Z",
+      "platforms": {
+        "android": {
+          "package": "io.github.nmanuelides.mtgreforged",
+          "version": "1.75.0g",
+          "code": 76895,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76895/mtg-reforged-v1.75.0g.apk",
+          "size": 61230796,
+          "date": "2026-12-08T19:15:39Z",
+          "notes": "Forge upstream 1f9a908fb1 merged into the fork.\n\nengine: 1f9a908fb1 / app: 43572fbaedeef58eb4d049260487fac89a72ea22",
+          "github": {
+            "repo": "nmanuelides/mtg-reforged",
+            "asset": "\\.apk$"
+          }
+        },
+        "windows": {
+          "kind": "portable",
+          "version": "1.75.0g",
+          "code": 76895,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76895/mtg-reforged-v1.75.0g-windows.exe",
+          "size": 175964160,
+          "date": "2026-12-08T19:15:39Z",
+          "notes": "Forge upstream 1f9a908fb1 merged into the fork.\n\nengine: 1f9a908fb1 / app: 43572fbaedeef58eb4d049260487fac89a72ea22",
+          "github": {
+            "repo": "nmanuelides/mtg-reforged",
+            "asset": "windows\\.exe$"
+          }
+        }
+      }
+    },
+    {
+      "id": "mtg-tokenizer",
+      "name": "MTG Tokenizer",
+      "tagline": "Tokens de Magic, con onda.",
+      "description": "Buscá cualquier token en Scryfall, poné hasta 4 tipos en un campo de batalla adaptable y llevá copias, giros, ataques y contadores con animaciones.",
+      "category": "Juegos",
+      "icon": "media/mtg-tokenizer/icon.svg",
+      "screenshots": [],
+      "updated": "2026-06-23T06:52:28.307Z",
+      "platforms": {
+        "android": {
+          "package": "com.mtgtokenizer",
+          "version": "1.0",
+          "code": 1,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/mtg-tokenizer-android-v1.0/mtg-tokenizer-android-1.0.apk",
+          "size": 12350124,
+          "sha256": "b96cabfcb4827a56a67503dbf945af9f14270fb36c5ef2bb59494b8486360a76",
+          "date": "2026-06-23T06:52:28.307Z"
+        }
+      }
+    },
+    {
+      "id": "orion",
+      "name": "Orion",
+      "tagline": "Películas, series y anime en streaming, con su propio companion.",
+      "description": "Reproductor de películas, series y anime con streaming por torrent, historial, novedades dentro de la app y autorización por dispositivo. En Windows se instala Orion Companion, que acompaña al teléfono desde la PC.",
+      "category": "Multimedia",
+      "icon": "media/orion/icon.svg",
+      "screenshots": [],
+      "updated": "2026-12-09T02:34:07.738Z",
+      "platforms": {
+        "android": {
+          "package": "app.orion",
+          "version": "1.0.103",
+          "code": 104,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-android-v1.0.103/orion-android-1.0.103.apk",
+          "size": 42108772,
+          "sha256": "828872b67af0cb65902de912d42ddf93fe847ad55b2ba2017350d0eac78e6a6e",
+          "date": "2026-12-09T02:34:07.738Z"
+        },
+        "windows": {
+          "kind": "portable",
+          "exe": "OrionCompanion.exe",
+          "version": "1.1.3",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-windows-v1.1.3/orion-windows-1.1.3.exe",
+          "size": 64559997,
+          "sha256": "078ff0bdf649356450fbec42fed69b839f96be6073dd95798cb4bf8833ee6983",
+          "date": "2026-12-08T18:45:58.664Z"
+        }
+      }
+    },
+    {
+      "id": "orion-control",
+      "name": "Orion Control",
+      "tagline": "El control remoto de Orion.",
+      "description": "Manejá Orion desde otro teléfono: navegación, reproducción y volumen, sin levantarte del sillón.",
+      "category": "Multimedia",
+      "icon": "media/orion-control/icon.svg",
+      "screenshots": [],
+      "updated": "2026-12-09T01:39:14.223Z",
+      "platforms": {
+        "android": {
+          "package": "app.orion.remote",
+          "version": "1.3.1",
+          "code": 6,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-control-android-v1.3.1/orion-control-android-1.3.1.apk",
+          "size": 9646446,
+          "sha256": "a91233ba96a480e0c0110034e91b2e800fe9e4c345d8dd7acb0eb6a7c6dcb357",
+          "date": "2026-12-09T01:39:14.223Z"
+        }
+      }
+    },
+    {
+      "id": "refractor",
+      "name": "Refractor",
+      "tagline": "Un launcher de vidrio líquido.",
+      "description": "Launcher para Android con contenedores de vidrio que refractan el fondo (shaders AGSL): esquinas, refracción, escarcha, aberración cromática y luz de borde ajustables, carpetas y estilos de íconos. Requiere Android 13.",
+      "category": "Personalización",
+      "icon": "media/refractor/icon.svg",
+      "screenshots": [],
+      "updated": "2026-10-31T00:07:26.975Z",
+      "platforms": {
+        "android": {
+          "package": "com.refractor.launcher",
+          "version": "0.6.3",
+          "code": 22,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/refractor-android-v0.6.3/refractor-android-0.6.3.apk",
+          "size": 24743864,
+          "sha256": "b9da16195d25f9ed79323317ed738d7d0a321251698ff5ab14cb1b6754671e91",
+          "date": "2026-10-31T00:07:26.975Z"
+        }
+      }
+    },
+    {
+      "id": "refractor-bar",
+      "name": "Refractor Bar",
+      "tagline": "La barra de apps flotante de vidrio para Windows 11.",
+      "description": "Barra de apps flotante para Windows 11 hecha con los mismos contenedores de vidrio líquido de Refractor: refracción, escarcha, aberración cromática, luz de borde, carpetas y estilos de íconos.",
+      "category": "Personalización",
+      "icon": "media/refractor-bar/icon.svg",
+      "screenshots": [],
+      "updated": "2026-12-06T03:17:52.726Z",
+      "platforms": {
+        "windows": {
+          "kind": "msi",
+          "displayName": "Refractor Bar",
+          "version": "0.1.0",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/refractor-bar-windows-v0.1.0/refractor-bar-windows-0.1.0.msi",
+          "size": 62852057,
+          "sha256": "dcac8f27902a135a3c1ec1abfcab314907924e3ca1ed6d7c65e22d8f56f95830",
+          "date": "2026-12-06T03:17:52.726Z"
+        }
+      }
+    },
+    {
+      "id": "vf-jugador",
+      "name": "Vampire Familiar",
+      "tagline": "Tu ficha de Vampiro: La Mascarada, viva.",
+      "description": "Gestor de personajes para Vampire: The Masquerade 3ª edición, versión Jugador: atributos, disciplinas, sangre y voluntad, sincronizado con la mesa del Narrador.",
+      "category": "Rol",
+      "icon": "media/vf-jugador/icon.svg",
+      "screenshots": [],
+      "updated": "2026-12-09T01:31:54Z",
+      "platforms": {
+        "android": {
+          "package": "com.vampirefamiliar.companion",
+          "version": "0.84",
+          "code": 84,
+          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-84/vampire-familiar-jugador.apk",
+          "size": 17138171,
+          "date": "2026-12-09T01:31:54Z",
+          "notes": "- Replace the background embers with dripping blood",
+          "github": {
+            "repo": "nmanuelides/vampire-familiar",
+            "asset": "jugador\\.apk$"
+          }
+        }
+      }
+    },
+    {
+      "id": "vf-narrador",
+      "name": "VF Narrador",
+      "tagline": "La mesa del Narrador de Vampire, en una pantalla.",
+      "description": "La versión Narrador de Vampire Familiar: ve las fichas de todos los jugadores, reparte experiencia y controla la crónica en tiempo real.",
+      "category": "Rol",
+      "icon": "media/vf-narrador/icon.svg",
+      "screenshots": [],
+      "updated": "2026-12-09T01:31:54Z",
+      "platforms": {
+        "android": {
+          "package": "com.vampirefamiliar.master",
+          "version": "0.84",
+          "code": 84,
+          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-84/vampire-familiar-narrador.apk",
+          "size": 17880554,
+          "date": "2026-12-09T01:31:54Z",
+          "notes": "- Replace the background embers with dripping blood",
+          "github": {
+            "repo": "nmanuelides/vampire-familiar",
+            "asset": "narrador\\.apk$"
+          }
+        }
+      }
+    }
+  ]
+}
