@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T05:38:59.763Z",
+  "generated": "2026-12-09T05:40:13.629Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-09T05:38:45.619Z",
+      "updated": "2026-12-09T05:40:06.530Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.8",
-          "code": 10008,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.8/magatsu-store-android-1.0.8.apk",
-          "size": 2999862,
-          "sha256": "15df4b4a210cabb2371849761199746810a1829ea322ba3cec5ff1d16f1c3a00",
-          "date": "2026-12-09T05:33:04.013Z"
+          "version": "1.0.9",
+          "code": 10009,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.9/magatsu-store-android-1.0.9.apk",
+          "size": 3022075,
+          "sha256": "b20d92e12dfb001002077af26723d6e01c5a6d8ed3ee580b07b391651f6dae33",
+          "date": "2026-12-09T05:40:06.530Z"
         },
         "windows": {
           "kind": "installer",
