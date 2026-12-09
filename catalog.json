@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T05:33:12.224Z",
+  "generated": "2026-12-09T05:35:55.184Z",
   "apps": [
     {
       "id": "centread",
@@ -353,8 +353,8 @@
     {
       "id": "orion",
       "name": "Orion",
-      "tagline": "Películas, series y anime en streaming, con su propio companion.",
-      "description": "Reproductor de películas, series y anime con streaming por torrent, historial, novedades dentro de la app y autorización por dispositivo. En Windows se instala Orion Companion, que acompaña al teléfono desde la PC.",
+      "tagline": "Películas, series y anime en streaming.",
+      "description": "Reproductor de películas, series y anime con streaming por torrent, historial, novedades dentro de la app y autorización por dispositivo. En la PC lo acompaña Orion Companion.",
       "category": "Multimedia",
       "icon": "media/orion/icon.svg",
       "screenshots": [],
@@ -368,15 +368,27 @@
           "size": 42108772,
           "sha256": "828872b67af0cb65902de912d42ddf93fe847ad55b2ba2017350d0eac78e6a6e",
           "date": "2026-12-09T02:34:07.738Z"
-        },
+        }
+      }
+    },
+    {
+      "id": "orion-companion",
+      "name": "Orion Companion",
+      "tagline": "El servidor de Orion en tu PC.",
+      "description": "Corre en Windows y le sirve contenido a Orion: comparte tus carpetas de películas y series con los celulares emparejados, sigue y descarga por torrent lo que mirás con la calidad que elegiste, y lo transmite al teléfono.",
+      "category": "Multimedia",
+      "icon": "media/orion-companion/icon.svg",
+      "screenshots": [],
+      "updated": "2026-12-09T02:40:07.533Z",
+      "platforms": {
         "windows": {
           "kind": "portable",
           "exe": "OrionCompanion.exe",
-          "version": "1.1.3",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-windows-v1.1.3/orion-windows-1.1.3.exe",
-          "size": 64559997,
-          "sha256": "078ff0bdf649356450fbec42fed69b839f96be6073dd95798cb4bf8833ee6983",
-          "date": "2026-12-08T18:45:58.664Z"
+          "version": "1.1.9",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-companion-windows-v1.1.9/orion-companion-windows-1.1.9.exe",
+          "size": 64565906,
+          "sha256": "97db9496a5e7a6ffa9e1ce51a937ca9252891e2eff271184598e5f8343dea069",
+          "date": "2026-12-09T02:40:07.533Z"
         }
       }
     },
