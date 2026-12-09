@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T05:50:21.627Z",
+  "generated": "2026-12-09T19:36:26.784Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-09T05:50:15.128Z",
+      "updated": "2026-12-09T19:36:18.204Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.11",
-          "code": 10011,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.11/magatsu-store-android-1.0.11.apk",
-          "size": 3073275,
-          "sha256": "0cad932a5cc84da5f172cb3bb7392a6c27eee62149fbba08b93a80823016aeeb",
-          "date": "2026-12-09T05:50:15.128Z"
+          "version": "1.0.12",
+          "code": 10012,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.12/magatsu-store-android-1.0.12.apk",
+          "size": 3095812,
+          "sha256": "d48e263c5904286d93dfc8578ee475559c01b5558ce42582bec5a8578eb2343a",
+          "date": "2026-12-09T19:36:18.204Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.11",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.11/magatsu-store-windows-1.0.11.exe",
-          "size": 102891808,
-          "sha256": "e25446e378f1836b6b9b8407272e44da7c390f7e1758f9ac59c61ce546eedf9d",
-          "date": "2026-12-09T05:49:51.289Z"
+          "version": "1.0.12",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.12/magatsu-store-windows-1.0.12.exe",
+          "size": 102892007,
+          "sha256": "6d77c172078cda53c7fa495c7993f1db2323f70df66f64539c34226e78e6bf4b",
+          "date": "2026-12-09T19:35:46.868Z"
         }
       }
     },
@@ -358,16 +358,16 @@
       "category": "Multimedia",
       "icon": "media/orion/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-09T02:34:07.738Z",
+      "updated": "2026-12-09T07:24:06.604Z",
       "platforms": {
         "android": {
           "package": "app.orion",
-          "version": "1.0.103",
-          "code": 104,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-android-v1.0.103/orion-android-1.0.103.apk",
-          "size": 42108772,
-          "sha256": "828872b67af0cb65902de912d42ddf93fe847ad55b2ba2017350d0eac78e6a6e",
-          "date": "2026-12-09T02:34:07.738Z"
+          "version": "1.0.104",
+          "code": 105,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-android-v1.0.104/orion-android-1.0.104.apk",
+          "size": 42109956,
+          "sha256": "1234cbba311bf0c0511a8a8b5b340f781d7743fefc89a90e4aad6381b8b592c7",
+          "date": "2026-12-09T07:24:06.604Z"
         }
       }
     },
@@ -379,16 +379,16 @@
       "category": "Multimedia",
       "icon": "media/orion-companion/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-09T02:40:07.533Z",
+      "updated": "2026-12-09T06:50:49.172Z",
       "platforms": {
         "windows": {
           "kind": "portable",
           "exe": "OrionCompanion.exe",
-          "version": "1.1.9",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-companion-windows-v1.1.9/orion-companion-windows-1.1.9.exe",
-          "size": 64565906,
-          "sha256": "97db9496a5e7a6ffa9e1ce51a937ca9252891e2eff271184598e5f8343dea069",
-          "date": "2026-12-09T02:40:07.533Z"
+          "version": "1.2.0",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-companion-windows-v1.2.0/orion-companion-windows-1.2.0.exe",
+          "size": 64568168,
+          "sha256": "4bb7634865ee3de8eeccd8a34cc07810a89ca1af76937307a7bb2bcd73d0ba2a",
+          "date": "2026-12-09T06:50:49.172Z"
         }
       }
     },
