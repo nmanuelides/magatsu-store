@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T19:36:26.784Z",
+  "generated": "2026-12-09T19:38:22.725Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-09T19:36:18.204Z",
+      "updated": "2026-12-09T19:38:15.793Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.12",
-          "code": 10012,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.12/magatsu-store-android-1.0.12.apk",
-          "size": 3095812,
-          "sha256": "d48e263c5904286d93dfc8578ee475559c01b5558ce42582bec5a8578eb2343a",
-          "date": "2026-12-09T19:36:18.204Z"
+          "version": "1.0.13",
+          "code": 10013,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.13/magatsu-store-android-1.0.13.apk",
+          "size": 3118349,
+          "sha256": "55d9ba708d5412ff1dda058dd5bb1fa30d5db0dfe588f44855a9f6602e5e031b",
+          "date": "2026-12-09T19:38:15.793Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.12",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.12/magatsu-store-windows-1.0.12.exe",
-          "size": 102892007,
-          "sha256": "6d77c172078cda53c7fa495c7993f1db2323f70df66f64539c34226e78e6bf4b",
-          "date": "2026-12-09T19:35:46.868Z"
+          "version": "1.0.13",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.13/magatsu-store-windows-1.0.13.exe",
+          "size": 102891978,
+          "sha256": "9cf1f6aaa31b9f55e3dc51d593e5c4dcf5b73a45192c70a771d4e8b5fc533c1b",
+          "date": "2026-12-09T19:37:46.949Z"
         }
       }
     },
