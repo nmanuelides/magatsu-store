@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T05:40:13.629Z",
+  "generated": "2026-12-09T05:47:55.594Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-09T05:40:06.530Z",
+      "updated": "2026-12-09T05:47:49.138Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.9",
-          "code": 10009,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.9/magatsu-store-android-1.0.9.apk",
-          "size": 3022075,
-          "sha256": "b20d92e12dfb001002077af26723d6e01c5a6d8ed3ee580b07b391651f6dae33",
-          "date": "2026-12-09T05:40:06.530Z"
+          "version": "1.0.10",
+          "code": 10010,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.10/magatsu-store-android-1.0.10.apk",
+          "size": 3044336,
+          "sha256": "f229eaacabb71ec31cc5bad6d094e6206505c662175b8aa84392b69a576323a2",
+          "date": "2026-12-09T05:47:49.138Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.9",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.9/magatsu-store-windows-1.0.9.exe",
-          "size": 102891602,
-          "sha256": "527e695e2792da1b1a34b1b5f0e4885346f0cc07b2f0e66c91702f9a884105e7",
-          "date": "2026-12-09T05:38:45.619Z"
+          "version": "1.0.10",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.10/magatsu-store-windows-1.0.10.exe",
+          "size": 102891630,
+          "sha256": "b28f46a20d8c74c1d28de6854dca0ed109a73a76fbb30a4f2d914627ec83a32d",
+          "date": "2026-12-09T05:47:23.530Z"
         }
       }
     },
