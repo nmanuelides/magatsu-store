@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T04:33:50.588Z",
+  "generated": "2026-12-09T04:58:35.786Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-09T03:34:23.872Z",
+      "updated": "2026-12-09T04:58:28.425Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.5",
-          "code": 10005,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.5/magatsu-store-android-1.0.5.apk",
-          "size": 2524091,
-          "sha256": "c90bed4d24258cce08aded045e57ca92e9adc5b363790307a0e61d0f83436ac6",
-          "date": "2026-12-09T03:34:23.872Z"
+          "version": "1.0.6",
+          "code": 10006,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.6/magatsu-store-android-1.0.6.apk",
+          "size": 2552346,
+          "sha256": "99d5684c5ccada210b92b495817c2dfc7db8cbcc6cf1d3d9bd0272de99db4479",
+          "date": "2026-12-09T04:58:28.425Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.5",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.5/magatsu-store-windows-1.0.5.exe",
-          "size": 102359200,
-          "sha256": "2b42b58f2e20097ece3d3b2064dfe2f44db67e086e0c15f325dabb0fd2417c45",
-          "date": "2026-12-09T03:34:16.413Z"
+          "version": "1.0.6",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.6/magatsu-store-windows-1.0.6.exe",
+          "size": 102359191,
+          "sha256": "33a33dddc818387d0a21ec0db79560e5f4f6cd9c41d0747cc7f2938752e6908b",
+          "date": "2026-12-09T04:58:15.376Z"
         }
       }
     },
