@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T05:35:55.184Z",
+  "generated": "2026-12-09T05:38:59.763Z",
   "apps": [
     {
       "id": "centread",
@@ -227,7 +227,7 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-09T05:33:04.013Z",
+      "updated": "2026-12-09T05:38:45.619Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.8",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.8/magatsu-store-windows-1.0.8.exe",
-          "size": 102891421,
-          "sha256": "f09535f234af3bb57dd044d6662c3825b7210f89468adc11f464e19acdbe75a2",
-          "date": "2026-12-09T05:32:49.821Z"
+          "version": "1.0.9",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.9/magatsu-store-windows-1.0.9.exe",
+          "size": 102891602,
+          "sha256": "527e695e2792da1b1a34b1b5f0e4885346f0cc07b2f0e66c91702f9a884105e7",
+          "date": "2026-12-09T05:38:45.619Z"
         }
       }
     },
