@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T04:58:35.786Z",
+  "generated": "2026-12-09T05:03:55.145Z",
   "apps": [
     {
       "id": "centread",
@@ -225,18 +225,18 @@
       "description": "El store de todo lo que se programa en casa: instala, actualiza y abre las apps de Android y Windows desde un solo lugar, y se actualiza a sí mismo.",
       "category": "Sistema",
       "self": true,
-      "icon": "media/magatsu-store/icon.svg",
+      "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-09T04:58:28.425Z",
+      "updated": "2026-12-09T05:03:48.274Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.6",
-          "code": 10006,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.6/magatsu-store-android-1.0.6.apk",
-          "size": 2552346,
-          "sha256": "99d5684c5ccada210b92b495817c2dfc7db8cbcc6cf1d3d9bd0272de99db4479",
-          "date": "2026-12-09T04:58:28.425Z"
+          "version": "1.0.7",
+          "code": 10007,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.7/magatsu-store-android-1.0.7.apk",
+          "size": 2977785,
+          "sha256": "c5962a0ad3ccee726f52ce8f7800033b3f76ddeb0889d7d409786ba98d707df3",
+          "date": "2026-12-09T05:03:48.274Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.6",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.6/magatsu-store-windows-1.0.6.exe",
-          "size": 102359191,
-          "sha256": "33a33dddc818387d0a21ec0db79560e5f4f6cd9c41d0747cc7f2938752e6908b",
-          "date": "2026-12-09T04:58:15.376Z"
+          "version": "1.0.7",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.7/magatsu-store-windows-1.0.7.exe",
+          "size": 102891418,
+          "sha256": "5753db775f9563403d828df1357333b865185f7b3cf372fcf5906d1990ebf09e",
+          "date": "2026-12-09T05:03:38.832Z"
         }
       }
     },
