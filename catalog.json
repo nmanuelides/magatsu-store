@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T19:38:22.725Z",
+  "generated": "2026-12-09T23:01:06.181Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-09T19:38:15.793Z",
+      "updated": "2026-12-09T23:00:57.759Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.13",
-          "code": 10013,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.13/magatsu-store-android-1.0.13.apk",
-          "size": 3118349,
-          "sha256": "55d9ba708d5412ff1dda058dd5bb1fa30d5db0dfe588f44855a9f6602e5e031b",
-          "date": "2026-12-09T19:38:15.793Z"
+          "version": "1.0.14",
+          "code": 10014,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.14/magatsu-store-android-1.0.14.apk",
+          "size": 3147868,
+          "sha256": "7de0565b7175f7aa3faeab62543f5be31a0e42ae4755d90fef9864373a23641c",
+          "date": "2026-12-09T23:00:57.759Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.13",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.13/magatsu-store-windows-1.0.13.exe",
-          "size": 102891978,
-          "sha256": "9cf1f6aaa31b9f55e3dc51d593e5c4dcf5b73a45192c70a771d4e8b5fc533c1b",
-          "date": "2026-12-09T19:37:46.949Z"
+          "version": "1.0.14",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.14/magatsu-store-windows-1.0.14.exe",
+          "size": 102892303,
+          "sha256": "85414cc48724a58b0c9d76616ea64ef25b96420d939855be55d4f4f0fb86af86",
+          "date": "2026-12-09T23:00:31.214Z"
         }
       }
     },
@@ -299,16 +299,16 @@
         "media/mtg-reforged/shot-4.webp",
         "media/mtg-reforged/shot-5.webp"
       ],
-      "updated": "2026-12-08T19:15:39Z",
+      "updated": "2026-12-09T21:58:36Z",
       "platforms": {
         "android": {
           "package": "io.github.nmanuelides.mtgreforged",
-          "version": "1.75.0g",
-          "code": 76895,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76895/mtg-reforged-v1.75.0g.apk",
-          "size": 61230796,
-          "date": "2026-12-08T19:15:39Z",
-          "notes": "Forge upstream 1f9a908fb1 merged into the fork.\n\nengine: 1f9a908fb1 / app: 43572fbaedeef58eb4d049260487fac89a72ea22",
+          "version": "1.75.0h",
+          "code": 76904,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76904/mtg-reforged-v1.75.0h.apk",
+          "size": 61225588,
+          "date": "2026-12-09T21:58:36Z",
+          "notes": "Forge upstream d9545db38d merged into the fork.\n\nengine: d9545db38d / app: 43572fbaedeef58eb4d049260487fac89a72ea22",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "\\.apk$"
@@ -316,12 +316,12 @@
         },
         "windows": {
           "kind": "portable",
-          "version": "1.75.0g",
-          "code": 76895,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76895/mtg-reforged-v1.75.0g-windows.exe",
-          "size": 175964160,
-          "date": "2026-12-08T19:15:39Z",
-          "notes": "Forge upstream 1f9a908fb1 merged into the fork.\n\nengine: 1f9a908fb1 / app: 43572fbaedeef58eb4d049260487fac89a72ea22",
+          "version": "1.75.0h",
+          "code": 76904,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76904/mtg-reforged-v1.75.0h-windows.exe",
+          "size": 175972352,
+          "date": "2026-12-09T21:58:36Z",
+          "notes": "Forge upstream d9545db38d merged into the fork.\n\nengine: d9545db38d / app: 43572fbaedeef58eb4d049260487fac89a72ea22",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "windows\\.exe$"
@@ -442,7 +442,7 @@
       "category": "Personalización",
       "icon": "media/refractor-bar/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-09T04:33:38.192Z",
+      "updated": "2026-12-09T22:06:23.021Z",
       "platforms": {
         "windows": {
           "kind": "msi",
@@ -450,8 +450,8 @@
           "version": "0.1.1",
           "url": "https://github.com/nmanuelides/magatsu-store/releases/download/refractor-bar-windows-v0.1.1/refractor-bar-windows-0.1.1.msi",
           "size": 62856152,
-          "sha256": "a33c64d949947ce99720ce135b3cb7395d78c5180ef020320391c417306a3515",
-          "date": "2026-12-09T04:33:38.192Z"
+          "sha256": "c62aed6810a87b881f5f7425956fa8a98b55f5e827bd2c0971681bb9ca0b684e",
+          "date": "2026-12-09T22:06:23.021Z"
         }
       }
     },
@@ -463,16 +463,16 @@
       "category": "Rol",
       "icon": "media/vf-jugador/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-09T01:31:54Z",
+      "updated": "2026-12-09T22:54:58Z",
       "platforms": {
         "android": {
           "package": "com.vampirefamiliar.companion",
-          "version": "0.84",
-          "code": 84,
-          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-84/vampire-familiar-jugador.apk",
+          "version": "0.85",
+          "code": 85,
+          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-85/vampire-familiar-jugador.apk",
           "size": 17138171,
-          "date": "2026-12-09T01:31:54Z",
-          "notes": "- Replace the background embers with dripping blood",
+          "date": "2026-12-09T22:54:58Z",
+          "notes": "- Import the web app's vampires and items into the new tables",
           "github": {
             "repo": "nmanuelides/vampire-familiar",
             "asset": "jugador\\.apk$"
@@ -488,16 +488,16 @@
       "category": "Rol",
       "icon": "media/vf-narrador/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-09T01:31:54Z",
+      "updated": "2026-12-09T22:54:58Z",
       "platforms": {
         "android": {
           "package": "com.vampirefamiliar.master",
-          "version": "0.84",
-          "code": 84,
-          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-84/vampire-familiar-narrador.apk",
-          "size": 17880554,
-          "date": "2026-12-09T01:31:54Z",
-          "notes": "- Replace the background embers with dripping blood",
+          "version": "0.85",
+          "code": 85,
+          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-85/vampire-familiar-narrador.apk",
+          "size": 17896942,
+          "date": "2026-12-09T22:54:58Z",
+          "notes": "- Import the web app's vampires and items into the new tables",
           "github": {
             "repo": "nmanuelides/vampire-familiar",
             "asset": "narrador\\.apk$"
