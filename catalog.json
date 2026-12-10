@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T01:27:22.297Z",
+  "generated": "2026-12-10T01:36:09.311Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-10T01:27:15.420Z",
+      "updated": "2026-12-10T01:36:02.885Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.21",
-          "code": 10021,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.21/magatsu-store-android-1.0.21.apk",
-          "size": 3352671,
-          "sha256": "6f327a23c87567450eb31689827565e0ea4026071952811da980daacb38157bf",
-          "date": "2026-12-10T01:27:15.420Z"
+          "version": "1.0.22",
+          "code": 10022,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.22/magatsu-store-android-1.0.22.apk",
+          "size": 3376692,
+          "sha256": "5a33a44588ae0e37a392f39a1cbcc4f3bc8830d2cf8e1ecc2c4e8b1ded9d6143",
+          "date": "2026-12-10T01:36:02.885Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.21",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.21/magatsu-store-windows-1.0.21.exe",
-          "size": 102893328,
-          "sha256": "1d69316e6232f3f6718a93f7b46a96df7ef92c74d446f4f67f65fe254b9a0eb8",
-          "date": "2026-12-10T01:26:50.477Z"
+          "version": "1.0.22",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.22/magatsu-store-windows-1.0.22.exe",
+          "size": 102893579,
+          "sha256": "42e2100899519279e61eb43da8f25d15041afd2b8b38ef503f1df4fdabac9e17",
+          "date": "2026-12-10T01:35:38.617Z"
         }
       }
     },
@@ -463,16 +463,16 @@
       "category": "Rol",
       "icon": "media/vf-jugador/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-10T00:38:06Z",
+      "updated": "2026-12-10T01:32:21Z",
       "platforms": {
         "android": {
           "package": "com.vampirefamiliar.companion",
-          "version": "0.89",
-          "code": 89,
-          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-89/vampire-familiar-jugador.apk",
-          "size": 17220095,
-          "date": "2026-12-10T00:38:06Z",
-          "notes": "- Upload avatars without upsert so the avatars bucket accepts them",
+          "version": "0.90",
+          "code": 90,
+          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-90/vampire-familiar-jugador.apk",
+          "size": 17236475,
+          "date": "2026-12-10T01:32:21Z",
+          "notes": "- Report physical dice in attacks and ready imported weapons",
           "github": {
             "repo": "nmanuelides/vampire-familiar",
             "asset": "jugador\\.apk$"
@@ -488,16 +488,16 @@
       "category": "Rol",
       "icon": "media/vf-narrador/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-10T00:38:06Z",
+      "updated": "2026-12-10T01:32:21Z",
       "platforms": {
         "android": {
           "package": "com.vampirefamiliar.master",
-          "version": "0.89",
-          "code": 89,
-          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-89/vampire-familiar-narrador.apk",
-          "size": 17962478,
-          "date": "2026-12-10T00:38:06Z",
-          "notes": "- Upload avatars without upsert so the avatars bucket accepts them",
+          "version": "0.90",
+          "code": 90,
+          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-90/vampire-familiar-narrador.apk",
+          "size": 17978862,
+          "date": "2026-12-10T01:32:21Z",
+          "notes": "- Report physical dice in attacks and ready imported weapons",
           "github": {
             "repo": "nmanuelides/vampire-familiar",
             "asset": "narrador\\.apk$"
