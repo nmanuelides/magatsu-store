@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T01:02:21.525Z",
+  "generated": "2026-12-10T01:27:22.297Z",
   "apps": [
     {
       "id": "centread",
@@ -175,25 +175,25 @@
       "category": "Sistema",
       "icon": "media/hal-monitor/icon.svg",
       "screenshots": [],
-      "updated": "2026-11-28T20:46:29.217Z",
+      "updated": "2026-12-10T01:13:41.454Z",
       "platforms": {
         "android": {
           "package": "dev.controllingfreak",
           "version": "1.0.1",
           "code": 1,
           "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-android-v1.0.1/hal-monitor-android-1.0.1.apk",
-          "size": 25094562,
-          "sha256": "b6b75329ee2a66c2603a8ffb65e2b14332dc061a161181b10673db8ed58cac92",
-          "date": "2026-11-22T09:22:36.666Z"
+          "size": 25110946,
+          "sha256": "32b612a49354894aaab9c49691a3f09ea3f6847fe3cf95d23ecb89c5ecac65c7",
+          "date": "2026-12-10T01:13:41.454Z"
         },
         "windows": {
           "kind": "portable",
           "exe": "HalMonitorAgent.exe",
           "version": "1.0.1",
           "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-windows-v1.0.1/hal-monitor-windows-1.0.1.exe",
-          "size": 65941909,
-          "sha256": "d73834b1b35f93c599dd6c270e9846306708f010ed53a8762fc9fcf385d0ca4f",
-          "date": "2026-11-28T20:46:29.217Z"
+          "size": 65946005,
+          "sha256": "53819c3eaf48cb5fde080f595abee241c70da2d84ced6f47e679309df6637060",
+          "date": "2026-12-10T01:09:51.868Z"
         }
       }
     },
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-10T01:02:15.005Z",
+      "updated": "2026-12-10T01:27:15.420Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.20",
-          "code": 10020,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.20/magatsu-store-android-1.0.20.apk",
-          "size": 3322312,
-          "sha256": "3eeda3e8c3cad7727131cedc4c00a50a600817a28cd3a43b10ac786bb8a1855c",
-          "date": "2026-12-10T01:02:15.005Z"
+          "version": "1.0.21",
+          "code": 10021,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.21/magatsu-store-android-1.0.21.apk",
+          "size": 3352671,
+          "sha256": "6f327a23c87567450eb31689827565e0ea4026071952811da980daacb38157bf",
+          "date": "2026-12-10T01:27:15.420Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.20",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.20/magatsu-store-windows-1.0.20.exe",
-          "size": 102893339,
-          "sha256": "933477b30cb8a03b58606b75a02b3e90df0c60b52c41a62c4ceaf6c956befb39",
-          "date": "2026-12-10T01:01:49.330Z"
+          "version": "1.0.21",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.21/magatsu-store-windows-1.0.21.exe",
+          "size": 102893328,
+          "sha256": "1d69316e6232f3f6718a93f7b46a96df7ef92c74d446f4f67f65fe254b9a0eb8",
+          "date": "2026-12-10T01:26:50.477Z"
         }
       }
     },
