@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T00:10:29.313Z",
+  "generated": "2026-12-10T00:50:30.728Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-10T00:10:21.890Z",
+      "updated": "2026-12-10T00:50:23.616Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.15",
-          "code": 10015,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.15/magatsu-store-android-1.0.15.apk",
-          "size": 3177511,
-          "sha256": "93601392a99f2026140f6cbdd42ad7b22a0d64f41123f40dcde8d7c495995c46",
-          "date": "2026-12-10T00:10:21.890Z"
+          "version": "1.0.16",
+          "code": 10016,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.16/magatsu-store-android-1.0.16.apk",
+          "size": 3207698,
+          "sha256": "32ac17928d49735e7753f525aa39f1eeda775149817244b0c7471565d3ad7ba0",
+          "date": "2026-12-10T00:50:23.616Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.15",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.15/magatsu-store-windows-1.0.15.exe",
-          "size": 102892446,
-          "sha256": "95ebf66fc3cf9c8e245fd4724e82c8b7d0a90ef4325901c6a0b223630187651c",
-          "date": "2026-12-10T00:09:53.002Z"
+          "version": "1.0.16",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.16/magatsu-store-windows-1.0.16.exe",
+          "size": 102893197,
+          "sha256": "188dda26a5a63ed993e3c1caee6124b4eab4d68c7a60aabd2631140af3b766e0",
+          "date": "2026-12-10T00:49:55.336Z"
         }
       }
     },
@@ -463,16 +463,16 @@
       "category": "Rol",
       "icon": "media/vf-jugador/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-10T00:04:46Z",
+      "updated": "2026-12-10T00:38:06Z",
       "platforms": {
         "android": {
           "package": "com.vampirefamiliar.companion",
-          "version": "0.86",
-          "code": 86,
-          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-86/vampire-familiar-jugador.apk",
-          "size": 17154555,
-          "date": "2026-12-10T00:04:46Z",
-          "notes": "- Redesign the character sheet editor from scratch",
+          "version": "0.89",
+          "code": 89,
+          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-89/vampire-familiar-jugador.apk",
+          "size": 17220095,
+          "date": "2026-12-10T00:38:06Z",
+          "notes": "- Upload avatars without upsert so the avatars bucket accepts them",
           "github": {
             "repo": "nmanuelides/vampire-familiar",
             "asset": "jugador\\.apk$"
@@ -488,16 +488,16 @@
       "category": "Rol",
       "icon": "media/vf-narrador/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-10T00:04:46Z",
+      "updated": "2026-12-10T00:38:06Z",
       "platforms": {
         "android": {
           "package": "com.vampirefamiliar.master",
-          "version": "0.86",
-          "code": 86,
-          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-86/vampire-familiar-narrador.apk",
-          "size": 17913322,
-          "date": "2026-12-10T00:04:46Z",
-          "notes": "- Redesign the character sheet editor from scratch",
+          "version": "0.89",
+          "code": 89,
+          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-89/vampire-familiar-narrador.apk",
+          "size": 17962478,
+          "date": "2026-12-10T00:38:06Z",
+          "notes": "- Upload avatars without upsert so the avatars bucket accepts them",
           "github": {
             "repo": "nmanuelides/vampire-familiar",
             "asset": "narrador\\.apk$"
