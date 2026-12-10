@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T23:55:42.722Z",
+  "generated": "2026-12-10T00:10:29.313Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-09T23:00:57.759Z",
+      "updated": "2026-12-10T00:10:21.890Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.14",
-          "code": 10014,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.14/magatsu-store-android-1.0.14.apk",
-          "size": 3147868,
-          "sha256": "7de0565b7175f7aa3faeab62543f5be31a0e42ae4755d90fef9864373a23641c",
-          "date": "2026-12-09T23:00:57.759Z"
+          "version": "1.0.15",
+          "code": 10015,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.15/magatsu-store-android-1.0.15.apk",
+          "size": 3177511,
+          "sha256": "93601392a99f2026140f6cbdd42ad7b22a0d64f41123f40dcde8d7c495995c46",
+          "date": "2026-12-10T00:10:21.890Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.14",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.14/magatsu-store-windows-1.0.14.exe",
-          "size": 102892303,
-          "sha256": "85414cc48724a58b0c9d76616ea64ef25b96420d939855be55d4f4f0fb86af86",
-          "date": "2026-12-09T23:00:31.214Z"
+          "version": "1.0.15",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.15/magatsu-store-windows-1.0.15.exe",
+          "size": 102892446,
+          "sha256": "95ebf66fc3cf9c8e245fd4724e82c8b7d0a90ef4325901c6a0b223630187651c",
+          "date": "2026-12-10T00:09:53.002Z"
         }
       }
     },
@@ -463,16 +463,16 @@
       "category": "Rol",
       "icon": "media/vf-jugador/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-09T22:54:58Z",
+      "updated": "2026-12-10T00:04:46Z",
       "platforms": {
         "android": {
           "package": "com.vampirefamiliar.companion",
-          "version": "0.85",
-          "code": 85,
-          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-85/vampire-familiar-jugador.apk",
-          "size": 17138171,
-          "date": "2026-12-09T22:54:58Z",
-          "notes": "- Import the web app's vampires and items into the new tables",
+          "version": "0.86",
+          "code": 86,
+          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-86/vampire-familiar-jugador.apk",
+          "size": 17154555,
+          "date": "2026-12-10T00:04:46Z",
+          "notes": "- Redesign the character sheet editor from scratch",
           "github": {
             "repo": "nmanuelides/vampire-familiar",
             "asset": "jugador\\.apk$"
@@ -488,16 +488,16 @@
       "category": "Rol",
       "icon": "media/vf-narrador/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-09T22:54:58Z",
+      "updated": "2026-12-10T00:04:46Z",
       "platforms": {
         "android": {
           "package": "com.vampirefamiliar.master",
-          "version": "0.85",
-          "code": 85,
-          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-85/vampire-familiar-narrador.apk",
-          "size": 17896942,
-          "date": "2026-12-09T22:54:58Z",
-          "notes": "- Import the web app's vampires and items into the new tables",
+          "version": "0.86",
+          "code": 86,
+          "url": "https://github.com/nmanuelides/vampire-familiar/releases/download/android-86/vampire-familiar-narrador.apk",
+          "size": 17913322,
+          "date": "2026-12-10T00:04:46Z",
+          "notes": "- Redesign the character sheet editor from scratch",
           "github": {
             "repo": "nmanuelides/vampire-familiar",
             "asset": "narrador\\.apk$"
