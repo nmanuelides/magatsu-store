@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T02:02:03.200Z",
+  "generated": "2026-12-11T20:18:43.895Z",
   "apps": [
     {
       "id": "centread",
@@ -175,25 +175,25 @@
       "category": "Sistema",
       "icon": "media/hal-monitor/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-10T02:01:46.617Z",
+      "updated": "2026-12-11T20:18:28.839Z",
       "platforms": {
         "android": {
           "package": "dev.controllingfreak",
-          "version": "1.0.2",
-          "code": 2,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-android-v1.0.2/hal-monitor-android-1.0.2.apk",
-          "size": 25110946,
-          "sha256": "c9f278a24e36d4465d54e32cf5f47dd91860a108e3ebb12aa6a2dd5d95ea1917",
-          "date": "2026-12-10T02:01:37.462Z"
+          "version": "1.0.3",
+          "code": 3,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-android-v1.0.3/hal-monitor-android-1.0.3.apk",
+          "size": 25242182,
+          "sha256": "37a22b4fa15099d10fba682e4953a2123434ef9840bf88cd700494bcfc51030c",
+          "date": "2026-12-11T20:18:21.112Z"
         },
         "windows": {
           "kind": "portable",
           "exe": "HalMonitorAgent.exe",
-          "version": "1.0.2",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-windows-v1.0.2/hal-monitor-windows-1.0.2.exe",
-          "size": 65946005,
-          "sha256": "eb86c059c2685e5a3bcf0fab0e341c2fbd72b0b80ec9d166dbd374ca33be128b",
-          "date": "2026-12-10T02:01:46.617Z"
+          "version": "1.0.3",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-windows-v1.0.3/hal-monitor-windows-1.0.3.exe",
+          "size": 72279141,
+          "sha256": "275613bd1d1f0acf99b5f79aacfde22b8a1ac5bdce2809a8e7a2c9753d7e95e6",
+          "date": "2026-12-11T20:18:28.839Z"
         }
       }
     },
@@ -299,16 +299,16 @@
         "media/mtg-reforged/shot-4.webp",
         "media/mtg-reforged/shot-5.webp"
       ],
-      "updated": "2026-12-09T21:58:36Z",
+      "updated": "2026-12-11T20:05:56Z",
       "platforms": {
         "android": {
           "package": "io.github.nmanuelides.mtgreforged",
-          "version": "1.75.0h",
-          "code": 76904,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76904/mtg-reforged-v1.75.0h.apk",
-          "size": 61225588,
-          "date": "2026-12-09T21:58:36Z",
-          "notes": "Forge upstream d9545db38d merged into the fork.\n\nengine: d9545db38d / app: 43572fbaedeef58eb4d049260487fac89a72ea22",
+          "version": "1.79.0",
+          "code": 76927,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76927/mtg-reforged-v1.79.0.apk",
+          "size": 61247504,
+          "date": "2026-12-11T20:05:56Z",
+          "notes": "Forge upstream 6870e12078 merged into the fork.\n\nengine: 6870e12078 / app: 0a3deb423f5f644f854a5be95af7b54c7b1f13a2",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "\\.apk$"
@@ -316,12 +316,12 @@
         },
         "windows": {
           "kind": "portable",
-          "version": "1.75.0h",
-          "code": 76904,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76904/mtg-reforged-v1.75.0h-windows.exe",
-          "size": 175972352,
-          "date": "2026-12-09T21:58:36Z",
-          "notes": "Forge upstream d9545db38d merged into the fork.\n\nengine: d9545db38d / app: 43572fbaedeef58eb4d049260487fac89a72ea22",
+          "version": "1.79.0",
+          "code": 76927,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76927/mtg-reforged-v1.79.0-windows.exe",
+          "size": 176001024,
+          "date": "2026-12-11T20:05:56Z",
+          "notes": "Forge upstream 6870e12078 merged into the fork.\n\nengine: 6870e12078 / app: 0a3deb423f5f644f854a5be95af7b54c7b1f13a2",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "windows\\.exe$"
@@ -358,16 +358,16 @@
       "category": "Multimedia",
       "icon": "media/orion/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-09T07:24:06.604Z",
+      "updated": "2026-12-10T03:58:29.426Z",
       "platforms": {
         "android": {
           "package": "app.orion",
-          "version": "1.0.104",
-          "code": 105,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-android-v1.0.104/orion-android-1.0.104.apk",
-          "size": 42109956,
-          "sha256": "1234cbba311bf0c0511a8a8b5b340f781d7743fefc89a90e4aad6381b8b592c7",
-          "date": "2026-12-09T07:24:06.604Z"
+          "version": "1.0.105",
+          "code": 106,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-android-v1.0.105/orion-android-1.0.105.apk",
+          "size": 42112432,
+          "sha256": "c7288a51a06f93a2930c035a215bc81382ddc17c0b8b3795312c9fe8f8c5d627",
+          "date": "2026-12-10T03:58:29.426Z"
         }
       }
     },
