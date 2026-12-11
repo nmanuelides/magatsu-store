@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-11T20:51:57.907Z",
+  "generated": "2026-12-11T22:03:10.668Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-10T01:40:04.228Z",
+      "updated": "2026-12-11T22:03:03.549Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.23",
-          "code": 10023,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.23/magatsu-store-android-1.0.23.apk",
-          "size": 3400613,
-          "sha256": "41886f54c27c09db4f96363cc02948b67b52a80683697ec24f1bd1cd98179489",
-          "date": "2026-12-10T01:40:04.228Z"
+          "version": "1.0.24",
+          "code": 10024,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.24/magatsu-store-android-1.0.24.apk",
+          "size": 3431464,
+          "sha256": "8a66502e22c650c11aad2956556ca2cad419e2848639d268db35a6aef9461726",
+          "date": "2026-12-11T22:03:03.549Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.23",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.23/magatsu-store-windows-1.0.23.exe",
-          "size": 102893561,
-          "sha256": "46e0164ba630bea404ae8674c7eb64d8a83f0c3714dabd2a46e7df39f1879417",
-          "date": "2026-12-10T01:39:40.118Z"
+          "version": "1.0.24",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.24/magatsu-store-windows-1.0.24.exe",
+          "size": 102893852,
+          "sha256": "0e39ca47682e94c3caf609b42c353a40df4c22849fd41ed31602ad0850e53554",
+          "date": "2026-12-11T22:02:34.591Z"
         }
       }
     },
@@ -315,7 +315,9 @@
           }
         },
         "windows": {
-          "kind": "portable",
+          "kind": "installer",
+          "displayName": "MTG Reforged",
+          "args": [],
           "version": "1.79.0",
           "code": 76927,
           "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76927/mtg-reforged-v1.79.0-windows.exe",
