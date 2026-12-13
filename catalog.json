@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T23:43:55.106Z",
+  "generated": "2026-12-13T23:56:16.604Z",
   "apps": [
     {
       "id": "centread",
@@ -461,20 +461,20 @@
       "id": "teclaido",
       "name": "Teclaido",
       "tagline": "Tu teclado, a tu manera.",
-      "description": "Teclado para Android en inglés y español a la vez, con autocorrección y sugerencias (casi 200.000 palabras que además aprenden las tuyas) y personalización total: temas (Aurora, Sakura, Synthwave, Terminal y más), colores, fondos con foto, tipografías y tamaños. Funciona sin internet.",
+      "description": "Teclado para Android en inglés y español a la vez, con autocorrección y sugerencias (casi 300.000 palabras con todas las conjugaciones, que además aprenden las tuyas) y personalización total: temas (Aurora, Sakura, Synthwave, Terminal y más), colores, fondos con foto, tipografías y tamaños. Funciona sin internet.",
       "category": "Utilidades",
       "icon": "media/teclaido/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-13T23:43:48.859Z",
+      "updated": "2026-12-13T23:56:10.357Z",
       "platforms": {
         "android": {
           "package": "com.teclaido",
-          "version": "1.2.5",
-          "code": 10205,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.2.5/teclaido-android-1.2.5.apk",
-          "size": 11825371,
-          "sha256": "4878ec50531ee2d62d43258365d60c951268adc0e54ce812af9cc02884fa4be1",
-          "date": "2026-12-13T23:43:48.859Z"
+          "version": "1.3.0",
+          "code": 10300,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.3.0/teclaido-android-1.3.0.apk",
+          "size": 13742605,
+          "sha256": "fb6e7c656cb553c3b8f91a7bfef56d1f74f2f6d2e21a80cb1cbc550f072f9742",
+          "date": "2026-12-13T23:56:10.357Z"
         }
       }
     },
