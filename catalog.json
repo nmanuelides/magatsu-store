@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T12:49:05.079Z",
+  "generated": "2026-12-13T22:15:25.524Z",
   "apps": [
     {
       "id": "centread",
@@ -460,21 +460,21 @@
     {
       "id": "teclaido",
       "name": "Teclaido",
-      "tagline": "Un teclado que te lee la mente.",
-      "description": "Teclado para Android en inglés y español que usa Claude para predecir la próxima palabra y corregir el texto. Trae varios temas (Aurora, Sakura, Synthwave, Terminal y más). Necesita tu propia API key de Anthropic.",
+      "tagline": "Tu teclado, a tu manera.",
+      "description": "Teclado para Android en inglés y español a la vez, con autocorrección y sugerencias (85.000 palabras que además aprenden las tuyas) y personalización total: temas (Aurora, Sakura, Synthwave, Terminal y más), colores, fondos con foto, tipografías y tamaños. Funciona sin internet.",
       "category": "Utilidades",
       "icon": "media/teclaido/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-13T12:26:42.902Z",
+      "updated": "2026-12-13T22:15:08.234Z",
       "platforms": {
         "android": {
           "package": "com.teclaido",
-          "version": "1.0.3",
-          "code": 10003,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.0.3/teclaido-android-1.0.3.apk",
-          "size": 23088321,
-          "sha256": "d7368eb014972321a22461d3c47a0f60dd62535077ef6d38ae3e115bdfd7f864",
-          "date": "2026-12-13T12:26:42.902Z"
+          "version": "1.1.0",
+          "code": 10100,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.1.0/teclaido-android-1.1.0.apk",
+          "size": 11173507,
+          "sha256": "4795ea691fa76ea780590bde705804f6cf33da00e59aebd5d2aedc56779a3edc",
+          "date": "2026-12-13T22:15:08.234Z"
         }
       }
     },
