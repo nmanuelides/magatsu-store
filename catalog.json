@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T09:51:36.072Z",
+  "generated": "2026-12-13T10:16:12.318Z",
   "apps": [
     {
       "id": "centread",
@@ -227,16 +227,16 @@
       "self": true,
       "icon": "media/magatsu-store/icon.png",
       "screenshots": [],
-      "updated": "2026-12-11T22:04:57.614Z",
+      "updated": "2026-12-13T10:16:02.598Z",
       "platforms": {
         "android": {
           "package": "com.magatsu.store",
-          "version": "1.0.25",
-          "code": 10025,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.25/magatsu-store-android-1.0.25.apk",
-          "size": 3431468,
-          "sha256": "0e12433f949d473ebb036f2c7280bd0bdb9653b0c6f92ddfa8a16f0aa8f71e81",
-          "date": "2026-12-11T22:04:57.614Z"
+          "version": "1.0.26",
+          "code": 10026,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-android-v1.0.26/magatsu-store-android-1.0.26.apk",
+          "size": 3431432,
+          "sha256": "d645fd32a7bdb5cbd5b6ac66f8a869fc9d1453f27be8cc9c00a31b2ec9639219",
+          "date": "2026-12-13T10:16:02.598Z"
         },
         "windows": {
           "kind": "installer",
@@ -245,11 +245,11 @@
             "--force-run"
           ],
           "displayName": "Magatsu store",
-          "version": "1.0.25",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.25/magatsu-store-windows-1.0.25.exe",
-          "size": 102894163,
-          "sha256": "fa31c3e3c4dc7902c5e0e2f48269433668c5cfb2179a5513e2c9c2aa0f6c255d",
-          "date": "2026-12-11T22:04:32.753Z"
+          "version": "1.0.26",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/magatsu-store-windows-v1.0.26/magatsu-store-windows-1.0.26.exe",
+          "size": 102894227,
+          "sha256": "46390242eb23d8fa4669997785084f59410331cf026246eadbf6f81a28c8458f",
+          "date": "2026-12-13T10:15:23.454Z"
         }
       }
     },
@@ -299,19 +299,34 @@
         "media/mtg-reforged/shot-4.webp",
         "media/mtg-reforged/shot-5.webp"
       ],
-      "updated": "2026-12-11T23:29:56Z",
+      "updated": "2026-12-13T01:53:09Z",
       "platforms": {
         "android": {
           "package": "io.github.nmanuelides.mtgreforged",
-          "version": "1.82.0",
-          "code": 76931,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76931/mtg-reforged-v1.82.0.apk",
-          "size": 61256864,
-          "date": "2026-12-11T23:29:56Z",
-          "notes": "Forge upstream cd2891bd2d merged into the fork.\n\nengine: cd2891bd2d / app: 8c58e2dba6d1f38890ee5409de2a7938c7b130b1",
+          "version": "1.93.0",
+          "code": 76953,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76953/mtg-reforged-v1.93.0.apk",
+          "size": 61296216,
+          "date": "2026-12-13T01:53:09Z",
+          "notes": "Forge upstream 1fd94be537 merged into the fork.\n\nengine: 1fd94be537 / app: 5c2d22ac102854479d279f1aff6070d2f6ac4141",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "\\.apk$"
+          }
+        },
+        "windows": {
+          "kind": "installer",
+          "displayName": "MTG Reforged",
+          "args": [],
+          "version": "1.93.0",
+          "code": 76953,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-76953/mtg-reforged-v1.93.0-windows.exe",
+          "size": 176128000,
+          "date": "2026-12-13T01:53:09Z",
+          "notes": "Forge upstream 1fd94be537 merged into the fork.\n\nengine: 1fd94be537 / app: 5c2d22ac102854479d279f1aff6070d2f6ac4141",
+          "github": {
+            "repo": "nmanuelides/mtg-reforged",
+            "asset": "windows\\.exe$"
           }
         }
       }
