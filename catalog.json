@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T02:43:02.122Z",
+  "generated": "2026-12-14T02:45:54.230Z",
   "apps": [
     {
       "id": "centread",
@@ -459,22 +459,22 @@
     },
     {
       "id": "teclaido",
-      "name": "Thock 486",
+      "name": "Thocky 486",
       "tagline": "El sonido de los teclados de los 80, en tu teléfono.",
       "description": "Teclado retro para Android, en inglés y español a la vez. Teclas mecánicas realistas con relieve, brillo y textura, y temas inspirados en las computadoras de los 80 (Retro 64, Oficina 84, Videoterminal, Platino, Chicle 86) además de Aurora, Sakura, Synthwave y más. Autocorrección y sugerencias con casi 300.000 palabras y todas las conjugaciones, que aprende cómo escribís (también importando tus chats de Telegram), escritura deslizando, símbolos en cada letra y personalización total: colores tecla por tecla, fondos con foto, tipografías y tamaños. Funciona sin internet.",
       "category": "Utilidades",
       "icon": "media/teclaido/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-14T02:42:55.549Z",
+      "updated": "2026-12-14T02:45:47.051Z",
       "platforms": {
         "android": {
           "package": "com.teclaido",
-          "version": "1.8.3",
-          "code": 10803,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.8.3/teclaido-android-1.8.3.apk",
-          "size": 13949514,
-          "sha256": "a19ed5ed2e8309662ef30e367ec154da1769e45bd62b950a65cd29d8e24a52f4",
-          "date": "2026-12-14T02:42:55.549Z"
+          "version": "1.9.0",
+          "code": 10900,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.9.0/teclaido-android-1.9.0.apk",
+          "size": 13966606,
+          "sha256": "87816bc0945e35b5151eeae2e661ab2bc820faa8dcb5dc5ab4b91f41116575ca",
+          "date": "2026-12-14T02:45:47.051Z"
         }
       }
     },
