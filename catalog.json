@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T02:27:43.601Z",
+  "generated": "2026-12-14T02:29:40.756Z",
   "apps": [
     {
       "id": "centread",
@@ -465,16 +465,16 @@
       "category": "Utilidades",
       "icon": "media/teclaido/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-14T02:27:36.581Z",
+      "updated": "2026-12-14T02:29:34.266Z",
       "platforms": {
         "android": {
           "package": "com.teclaido",
-          "version": "1.7.0",
-          "code": 10700,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.7.0/teclaido-android-1.7.0.apk",
+          "version": "1.7.1",
+          "code": 10701,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.7.1/teclaido-android-1.7.1.apk",
           "size": 13791757,
-          "sha256": "04c2caab887b41f52d7879a96ca1b53af89974bb556af648bb0ce94c0bb94967",
-          "date": "2026-12-14T02:27:36.581Z"
+          "sha256": "123444b8d5016ea27d7392eaf92732dd28d98d9d7d2d083640eb0452e741bf77",
+          "date": "2026-12-14T02:29:34.266Z"
         }
       }
     },
