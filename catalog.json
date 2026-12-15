@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T22:28:40.434Z",
+  "generated": "2026-12-15T22:46:45.771Z",
   "apps": [
     {
       "id": "centread",
@@ -175,16 +175,16 @@
       "category": "Sistema",
       "icon": "media/hal-monitor/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-15T22:28:32.969Z",
+      "updated": "2026-12-15T22:46:39.270Z",
       "platforms": {
         "android": {
           "package": "dev.controllingfreak",
-          "version": "1.0.8",
-          "code": 8,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-android-v1.0.8/hal-monitor-android-1.0.8.apk",
+          "version": "1.0.9",
+          "code": 9,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-android-v1.0.9/hal-monitor-android-1.0.9.apk",
           "size": 25305094,
-          "sha256": "6a4634680908efe5a90f8b8eed5bdc1c1beaf896f0ca98253e617fa121df3548",
-          "date": "2026-12-15T22:28:32.969Z"
+          "sha256": "72bf18e994a7d4fa614fa89c59f82f5635334d006ea3d47f2fea2a57891bbc8b",
+          "date": "2026-12-15T22:46:39.270Z"
         },
         "windows": {
           "kind": "portable",
