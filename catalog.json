@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T21:25:13.012Z",
+  "generated": "2026-12-16T21:49:38.203Z",
   "apps": [
     {
       "id": "centread",
@@ -175,25 +175,25 @@
       "category": "Sistema",
       "icon": "media/hal-monitor/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-15T22:46:39.270Z",
+      "updated": "2026-12-16T21:41:05.183Z",
       "platforms": {
         "android": {
           "package": "dev.controllingfreak",
           "version": "1.0.9",
           "code": 9,
           "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-android-v1.0.9/hal-monitor-android-1.0.9.apk",
-          "size": 25305094,
-          "sha256": "72bf18e994a7d4fa614fa89c59f82f5635334d006ea3d47f2fea2a57891bbc8b",
-          "date": "2026-12-15T22:46:39.270Z"
+          "size": 25321478,
+          "sha256": "36e3bcd4e14a4f4ffee40269cbe0a36b86aa34a5f2decf3e72034dd434c36486",
+          "date": "2026-12-16T21:40:49.045Z"
         },
         "windows": {
           "kind": "portable",
           "exe": "HalMonitorAgent.exe",
-          "version": "1.0.5",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-windows-v1.0.5/hal-monitor-windows-1.0.5.exe",
-          "size": 72279141,
-          "sha256": "345b8a45e0976c0f0492969c94238130fa7edba7ad49eef379f5afbeeb88d2d2",
-          "date": "2026-12-11T23:34:31.718Z"
+          "version": "1.0.9",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-windows-v1.0.9/hal-monitor-windows-1.0.9.exe",
+          "size": 72283237,
+          "sha256": "5e12b43bc780c730f113083db2edb05e46ef301b1a9f9f5851582d4c89cc3ca8",
+          "date": "2026-12-16T21:41:05.183Z"
         }
       }
     },
@@ -465,16 +465,16 @@
       "category": "Utilidades",
       "icon": "media/teclaido/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-16T21:25:03.981Z",
+      "updated": "2026-12-16T21:49:30.629Z",
       "platforms": {
         "android": {
           "package": "com.teclaido",
-          "version": "1.18.0",
-          "code": 11800,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.18.0/teclaido-android-1.18.0.apk",
+          "version": "1.18.1",
+          "code": 11801,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.18.1/teclaido-android-1.18.1.apk",
           "size": 19102075,
-          "sha256": "d0a6a037732097e1eba4aba7af3db35ebf18c697be6c969b939020683858b67b",
-          "date": "2026-12-16T21:25:03.981Z"
+          "sha256": "d60a556c33b77296511a32ad7b59f159a2b0dba79228fc196dc6582066b8b7b9",
+          "date": "2026-12-16T21:49:30.629Z"
         }
       }
     },
