@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T18:36:45.122Z",
+  "generated": "2026-12-17T19:20:01.198Z",
   "apps": [
     {
       "id": "centread",
@@ -423,16 +423,16 @@
       "category": "Personalización",
       "icon": "media/refractor/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-17T18:34:40.880Z",
+      "updated": "2026-12-17T19:19:41.447Z",
       "platforms": {
         "android": {
           "package": "com.refractor.launcher",
-          "version": "0.6.4",
-          "code": 23,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/refractor-android-v0.6.4/refractor-android-0.6.4.apk",
+          "version": "0.6.5",
+          "code": 24,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/refractor-android-v0.6.5/refractor-android-0.6.5.apk",
           "size": 24743864,
-          "sha256": "ece114e471847733146a557971f74c7d538f19e3575f38071ec09647efb12624",
-          "date": "2026-12-17T18:34:40.880Z"
+          "sha256": "0a39af03dc53bc279ce6296879f1db0d0624554f6ac354233b7b49dc32458f16",
+          "date": "2026-12-17T19:19:41.447Z"
         }
       }
     },
