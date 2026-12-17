@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T08:25:36.819Z",
+  "generated": "2026-12-17T18:36:45.122Z",
   "apps": [
     {
       "id": "centread",
@@ -299,16 +299,16 @@
         "media/mtg-reforged/shot-4.webp",
         "media/mtg-reforged/shot-5.webp"
       ],
-      "updated": "2026-12-16T20:55:25Z",
+      "updated": "2026-12-17T13:56:48Z",
       "platforms": {
         "android": {
           "package": "io.github.nmanuelides.mtgreforged",
-          "version": "2.17.0",
-          "code": 77022,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77022/mtg-reforged-v2.17.0.apk",
-          "size": 61265960,
-          "date": "2026-12-16T20:55:25Z",
-          "notes": "Built and published from the developer's PC.\n\nengine: da421d4c33 / app: 9350b6246ec7c106802a885a15c688f2db2a414c",
+          "version": "2.17.0a",
+          "code": 77028,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77028/mtg-reforged-v2.17.0a.apk",
+          "size": 61308432,
+          "date": "2026-12-17T13:56:48Z",
+          "notes": "Forge upstream 8942980ab8 merged into the fork.\n\nengine: 8942980ab8 / app: 9350b6246ec7c106802a885a15c688f2db2a414c",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "\\.apk$"
@@ -318,12 +318,12 @@
           "kind": "installer",
           "displayName": "MTG Reforged",
           "args": [],
-          "version": "2.17.0",
-          "code": 77022,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77022/mtg-reforged-v2.17.0-windows.exe",
-          "size": 179534336,
-          "date": "2026-12-16T20:55:25Z",
-          "notes": "Built and published from the developer's PC.\n\nengine: da421d4c33 / app: 9350b6246ec7c106802a885a15c688f2db2a414c",
+          "version": "2.17.0a",
+          "code": 77028,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77028/mtg-reforged-v2.17.0a-windows.exe",
+          "size": 176230400,
+          "date": "2026-12-17T13:56:48Z",
+          "notes": "Forge upstream 8942980ab8 merged into the fork.\n\nengine: 8942980ab8 / app: 9350b6246ec7c106802a885a15c688f2db2a414c",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "windows\\.exe$"
@@ -423,16 +423,16 @@
       "category": "Personalización",
       "icon": "media/refractor/icon.svg",
       "screenshots": [],
-      "updated": "2026-10-31T00:07:26.975Z",
+      "updated": "2026-12-17T18:34:40.880Z",
       "platforms": {
         "android": {
           "package": "com.refractor.launcher",
-          "version": "0.6.3",
-          "code": 22,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/refractor-android-v0.6.3/refractor-android-0.6.3.apk",
+          "version": "0.6.4",
+          "code": 23,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/refractor-android-v0.6.4/refractor-android-0.6.4.apk",
           "size": 24743864,
-          "sha256": "b9da16195d25f9ed79323317ed738d7d0a321251698ff5ab14cb1b6754671e91",
-          "date": "2026-10-31T00:07:26.975Z"
+          "sha256": "ece114e471847733146a557971f74c7d538f19e3575f38071ec09647efb12624",
+          "date": "2026-12-17T18:34:40.880Z"
         }
       }
     },
