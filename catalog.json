@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T01:52:40.308Z",
+  "generated": "2026-12-17T08:25:36.819Z",
   "apps": [
     {
       "id": "centread",
@@ -175,25 +175,25 @@
       "category": "Sistema",
       "icon": "media/hal-monitor/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-17T01:52:19.054Z",
+      "updated": "2026-12-17T08:25:09.909Z",
       "platforms": {
         "android": {
           "package": "dev.controllingfreak",
-          "version": "1.0.12",
-          "code": 12,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-android-v1.0.12/hal-monitor-android-1.0.12.apk",
+          "version": "1.0.13",
+          "code": 13,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-android-v1.0.13/hal-monitor-android-1.0.13.apk",
           "size": 25321482,
-          "sha256": "867844cb8949badeffc7d91136e78f9dd78f025a3afc17bfe7b43beda9e93a82",
-          "date": "2026-12-17T01:52:09.727Z"
+          "sha256": "fb29e501649409fd6f970726c9b41a3f3581348f978df94853e635b2c7156757",
+          "date": "2026-12-17T08:24:59.300Z"
         },
         "windows": {
           "kind": "portable",
           "exe": "HalMonitorAgent.exe",
-          "version": "1.0.12",
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-windows-v1.0.12/hal-monitor-windows-1.0.12.exe",
+          "version": "1.0.13",
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/hal-monitor-windows-v1.0.13/hal-monitor-windows-1.0.13.exe",
           "size": 72287335,
-          "sha256": "58cc94186469a8ffef04d721b3baedd99a4bd6f0df2eec62429c5969f99b7c90",
-          "date": "2026-12-17T01:52:19.054Z"
+          "sha256": "4b98541e44c40ff9b9ea4bd43545e89d59a9ef6a0467c4e75a590418e3dd6b85",
+          "date": "2026-12-17T08:25:09.909Z"
         }
       }
     },
