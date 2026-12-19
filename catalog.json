@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T19:37:44.049Z",
+  "generated": "2026-12-19T18:49:24.910Z",
   "apps": [
     {
       "id": "centread",
@@ -299,16 +299,16 @@
         "media/mtg-reforged/shot-4.webp",
         "media/mtg-reforged/shot-5.webp"
       ],
-      "updated": "2026-12-17T13:56:48Z",
+      "updated": "2026-12-19T12:55:56Z",
       "platforms": {
         "android": {
           "package": "io.github.nmanuelides.mtgreforged",
-          "version": "2.17.0a",
-          "code": 77028,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77028/mtg-reforged-v2.17.0a.apk",
-          "size": 61308432,
-          "date": "2026-12-17T13:56:48Z",
-          "notes": "Forge upstream 8942980ab8 merged into the fork.\n\nengine: 8942980ab8 / app: 9350b6246ec7c106802a885a15c688f2db2a414c",
+          "version": "2.18.0b",
+          "code": 77056,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77056/mtg-reforged-v2.18.0b.apk",
+          "size": 62881020,
+          "date": "2026-12-19T12:55:56Z",
+          "notes": "Forge upstream affbebeefa merged into the fork.\n\nengine: affbebeefa / app: fbb69b9c8f31f673afe4667755ab2f47d576bcdc",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "\\.apk$"
@@ -318,12 +318,12 @@
           "kind": "installer",
           "displayName": "MTG Reforged",
           "args": [],
-          "version": "2.17.0a",
-          "code": 77028,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77028/mtg-reforged-v2.17.0a-windows.exe",
-          "size": 176230400,
-          "date": "2026-12-17T13:56:48Z",
-          "notes": "Forge upstream 8942980ab8 merged into the fork.\n\nengine: 8942980ab8 / app: 9350b6246ec7c106802a885a15c688f2db2a414c",
+          "version": "2.18.0b",
+          "code": 77056,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77056/mtg-reforged-v2.18.0b-windows.exe",
+          "size": 177795072,
+          "date": "2026-12-19T12:55:56Z",
+          "notes": "Forge upstream affbebeefa merged into the fork.\n\nengine: affbebeefa / app: fbb69b9c8f31f673afe4667755ab2f47d576bcdc",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "windows\\.exe$"
@@ -465,16 +465,16 @@
       "category": "Utilidades",
       "icon": "media/teclaido/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-17T19:37:36.651Z",
+      "updated": "2026-12-19T18:49:16.256Z",
       "platforms": {
         "android": {
           "package": "com.teclaido",
-          "version": "1.19.0",
-          "code": 11900,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.19.0/teclaido-android-1.19.0.apk",
-          "size": 19118459,
-          "sha256": "422b290d5e7b75536452deed43893b80df42ad1789cb6de6cc8a966090a1d6e7",
-          "date": "2026-12-17T19:37:36.651Z"
+          "version": "1.20.0",
+          "code": 12000,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.20.0/teclaido-android-1.20.0.apk",
+          "size": 19118463,
+          "sha256": "04b69247c9c6d21ebf379dc5c0ef9e238940f391337c396c65f5af725242fba9",
+          "date": "2026-12-19T18:49:16.256Z"
         }
       }
     },
