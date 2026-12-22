@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-19T18:49:24.910Z",
+  "generated": "2026-12-22T18:56:49.416Z",
   "apps": [
     {
       "id": "centread",
@@ -299,16 +299,16 @@
         "media/mtg-reforged/shot-4.webp",
         "media/mtg-reforged/shot-5.webp"
       ],
-      "updated": "2026-12-19T12:55:56Z",
+      "updated": "2026-12-22T14:47:06Z",
       "platforms": {
         "android": {
           "package": "io.github.nmanuelides.mtgreforged",
-          "version": "2.18.0b",
-          "code": 77056,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77056/mtg-reforged-v2.18.0b.apk",
-          "size": 62881020,
-          "date": "2026-12-19T12:55:56Z",
-          "notes": "Forge upstream affbebeefa merged into the fork.\n\nengine: affbebeefa / app: fbb69b9c8f31f673afe4667755ab2f47d576bcdc",
+          "version": "2.21.0c",
+          "code": 77085,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77085/mtg-reforged-v2.21.0c.apk",
+          "size": 62881392,
+          "date": "2026-12-22T14:47:06Z",
+          "notes": "Forge upstream 660b3aaef6 merged into the fork.\n\nengine: 660b3aaef6 / app: 1accb82c9b369d47c72fb2306ef400828949d8e5",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "\\.apk$"
@@ -318,12 +318,12 @@
           "kind": "installer",
           "displayName": "MTG Reforged",
           "args": [],
-          "version": "2.18.0b",
-          "code": 77056,
-          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77056/mtg-reforged-v2.18.0b-windows.exe",
-          "size": 177795072,
-          "date": "2026-12-19T12:55:56Z",
-          "notes": "Forge upstream affbebeefa merged into the fork.\n\nengine: affbebeefa / app: fbb69b9c8f31f673afe4667755ab2f47d576bcdc",
+          "version": "2.21.0c",
+          "code": 77085,
+          "url": "https://github.com/nmanuelides/mtg-reforged/releases/download/build-77085/mtg-reforged-v2.21.0c-windows.exe",
+          "size": 177799168,
+          "date": "2026-12-22T14:47:06Z",
+          "notes": "Forge upstream 660b3aaef6 merged into the fork.\n\nengine: 660b3aaef6 / app: 1accb82c9b369d47c72fb2306ef400828949d8e5",
           "github": {
             "repo": "nmanuelides/mtg-reforged",
             "asset": "windows\\.exe$"
@@ -360,16 +360,16 @@
       "category": "Multimedia",
       "icon": "media/orion/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-10T03:58:29.426Z",
+      "updated": "2026-12-21T15:34:30.255Z",
       "platforms": {
         "android": {
           "package": "app.orion",
-          "version": "1.0.105",
-          "code": 106,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-android-v1.0.105/orion-android-1.0.105.apk",
-          "size": 42112432,
-          "sha256": "c7288a51a06f93a2930c035a215bc81382ddc17c0b8b3795312c9fe8f8c5d627",
-          "date": "2026-12-10T03:58:29.426Z"
+          "version": "1.0.107",
+          "code": 108,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/orion-android-v1.0.107/orion-android-1.0.107.apk",
+          "size": 42133792,
+          "sha256": "b7862cd9d47f5685f0397cf31bf0794dc3cb3e6ec56b4d0b8ba3295aa9b4dfb0",
+          "date": "2026-12-21T15:34:30.255Z"
         }
       }
     },
@@ -465,16 +465,16 @@
       "category": "Utilidades",
       "icon": "media/teclaido/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-19T18:49:16.256Z",
+      "updated": "2026-12-22T18:56:39.938Z",
       "platforms": {
         "android": {
           "package": "com.teclaido",
-          "version": "1.20.0",
-          "code": 12000,
-          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.20.0/teclaido-android-1.20.0.apk",
+          "version": "1.20.1",
+          "code": 12001,
+          "url": "https://github.com/nmanuelides/magatsu-store/releases/download/teclaido-android-v1.20.1/teclaido-android-1.20.1.apk",
           "size": 19118463,
-          "sha256": "04b69247c9c6d21ebf379dc5c0ef9e238940f391337c396c65f5af725242fba9",
-          "date": "2026-12-19T18:49:16.256Z"
+          "sha256": "d1265d549365d6e07b2d7f8810617f75b66beaa6b426f3a9bace4d5bc16b63fb",
+          "date": "2026-12-22T18:56:39.938Z"
         }
       }
     },
